@@ -171,9 +171,9 @@ cd c:\mcdev\EditorExtensionStarterKit     &lt;&lt; Use the development folder na
 </code></pre>
 <p>This will run the TypeScript compiler and compile your extension source code.  If it compiles successfully, the compiled code will be deployed to the <code>development_behavior_packs\&lt;my extension name [BP]\scripts</code> folder, ready for Minecraft.  </p>
 <p>&nbsp;</p>
-<h3 id="open-minecraft-preview">Open Minecraft (Preview)</h3>
-<p>Currently, Bedrock Editor is only available in Preview editions of Minecraft Bedrock - you need to make sure that you&#39;ve installed the Preview edition from the Microsoft Store (or Minecraft Installer). Here is <a href="https://learn.microsoft.com/en-us/minecraft/creator/documents/editorinstallation#install-minecraft-preview">information on installing Preview</a>.</p>
-<p>There are a few methods to open Minecraft (Preview) in Editor mode:</p>
+<h3 id="open-minecraft">Open Minecraft</h3>
+<p>Bedrock Editor is available in either Preview or regular editions of Minecraft Bedrock.
+<p></p>There are a few methods to open Minecraft in Editor mode:</p></p>
 <ol>
 <li>Using the Extension Starter Kit build scripts. Go to the Visual Studio terminal and type:</li>
 </ol>
@@ -185,10 +185,10 @@ cd c:\mcdev\EditorExtensionStarterKit     &lt;&lt; Use the development folder na
 <pre><code class="language-powershell">.\launch-editor.ps1
 </code></pre>
 <p>(You can create a shortcut to this file on your desktop or Start Menu to make it easier)  </p>
-<p>Minecraft Preview should start up in Editor mode. You can tell it&#39;s Editor mode because the usual <code>Play Game</code> and <code>Settings</code> buttons are missing, and you&#39;re immediately presented with a <code>Create Project</code> screen.</p>
+<p>Minecraft should start up in Editor mode. You can tell it&#39;s Editor mode because the usual <code>Play Game</code> and <code>Settings</code> buttons are missing, and you&#39;re immediately presented with a <code>Create Project</code> screen.</p>
 <p>&nbsp;</p>
 <h3 id="test-your-extension">Test your extension</h3>
-<p>Once Bedrock Editor is open in Minecraft Preview, create a new project and give it any name you want. Before you leave project creation, go to the <code>Behavior Packs</code> tab and navigate to <code>Available Packs</code>.  You should see your new Editor Extension in that list.  </p>
+<p>Once Bedrock Editor is open in Minecraft, create a new project and give it any name you want. Before you leave project creation, go to the <code>Behavior Packs</code> tab and navigate to <code>Available Packs</code>.  You should see your new Editor Extension in that list.  </p>
 <p>Activate the behavior pack in your world project and then add the Resource pack.  </p>
 <p>Launch the project. Your extension should be loaded into the Editor environment! </p>
 <h1 id="-4"></h1>
@@ -277,5 +277,4 @@ cd c:\mcdev\EditorExtensionStarterKit     &lt;&lt; Use the development folder na
 <ul>
 <li><strong>ALWAYS</strong> make backups- learn to use Git (or an alternative like SVN) or back it up to the cloud in case of emergencies!</li>
 <li>Minecraft Preview Edition and Minecraft are different apps, and they don&#39;t share the same data or data folders. You&#39;ll know you&#39;re in beta if you see this in the filename: <code>MinecraftWindowsBeta_8wekyb3d8bbwe</code>.</li>
-<li>Editor is <em>currently</em> only available in the Preview Edition of Minecraft - your extensions will not work in the regular Minecraft game.</li>
 </ul>

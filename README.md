@@ -209,10 +209,9 @@ This will run the TypeScript compiler and compile your extension source code.  I
 
 &nbsp;
 
-### Open Minecraft (Preview)
-Currently, Bedrock Editor is only available in Preview editions of Minecraft Bedrock - you need to make sure that you've installed the Preview edition from the Microsoft Store (or Minecraft Installer). Here is [information on installing Preview](https://learn.microsoft.com/en-us/minecraft/creator/documents/editorinstallation#install-minecraft-preview).
-
-There are a few methods to open Minecraft (Preview) in Editor mode:
+### Open Minecraft
+Bedrock Editor is available in either Preview or regular editions of Minecraft Bedrock.
+There are a few methods to open Minecraft in Editor mode:
 
 1. Using the Extension Starter Kit build scripts. Go to the Visual Studio terminal and type: 
 ```bash
@@ -226,12 +225,12 @@ npm run launch
 
 (You can create a shortcut to this file on your desktop or Start Menu to make it easier)  
 
-Minecraft Preview should start up in Editor mode. You can tell it's Editor mode because the usual `Play Game` and `Settings` buttons are missing, and you're immediately presented with a `Create Project` screen.
+Minecraft should start up in Editor mode. You can tell it's Editor mode because the usual `Play Game` and `Settings` buttons are missing, and you're immediately presented with a `Create Project` screen.
 
 &nbsp;
 
 ### Test your extension
-Once Bedrock Editor is open in Minecraft Preview, create a new project and give it any name you want. Before you leave project creation, go to the `Behavior Packs` tab and navigate to `Available Packs`.  You should see your new Editor Extension in that list.  
+Once Bedrock Editor is open in Minecraft, create a new project and give it any name you want. Before you leave project creation, go to the `Behavior Packs` tab and navigate to `Available Packs`.  You should see your new Editor Extension in that list.  
 
 Activate the behavior pack in your world project and then add the Resource pack.  
 
@@ -350,4 +349,3 @@ Now that you're up and running, you might want to know a little more about how t
 
 - **ALWAYS** make backups- learn to use Git (or an alternative like SVN) or back it up to the cloud in case of emergencies!
 - Minecraft Preview Edition and Minecraft are different apps, and they don't share the same data or data folders. You'll know you're in beta if you see this in the filename: `MinecraftWindowsBeta_8wekyb3d8bbwe`.
-- Editor is *currently* only available in the Preview Edition of Minecraft - your extensions will not work in the regular Minecraft game.
